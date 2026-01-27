@@ -27,11 +27,11 @@ class FileProvisioner:
         with open(self.source_txt, 'r') as f:
             file_names = [line.strip() for line in f if line.strip()]
 
+        # Validating if the creation files job it's correct
         user_response = input(
-            f"{len(file_names)} files will be created, do you want continue? Y/N... ")
+            f"{len(file_names)} files will be created, do you want to continue? Y/N... ")
         user_response = user_response.upper()
         if user_response in ('Y', 'YES'):
-
             print(
                 f"starting files creation {len(file_names)} items to create into")
 
